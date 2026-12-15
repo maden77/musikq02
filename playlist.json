@@ -6,5 +6,10 @@
       "artist": "musikq02",
       "url": "https://raw.githubusercontent.com/maden77/musikq02/main/music/astaga-bercanda-jakarta-dangdut-revolution.mp4"
     }
+  ],
+  "sources": [
+    "https://raw.githubusercontent.com/maden77/musikq/main/playlist.json",
+    "https://raw.githubusercontent.com/maden77/musikq01/main/playlist.json",
+    "https://raw.githubusercontent.com/maden77/musikq02/main/playlist.json"
   ]
 }
